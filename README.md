@@ -3,9 +3,9 @@
 # 📄 CV – Kostiantyn Mantsurov
 
 [![Live CV](https://img.shields.io/badge/Live_CV-35439F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://ephtianura.github.io/CV/)
-[![Download PDF](https://img.shields.io/badge/Download_PDF-24292F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./docs/CV_CSharp_Backend_Mantsurov.pdf)
+[![Download PDF](https://img.shields.io/badge/Download_PDF-24292F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./docs/Mantsurov_CV_DotNet_Backend.pdf)
 
-<img alt="cv-preview" src="./docs/CV_CSharp_Backend_Mantsurov.png" width="100%" />
+<img alt="cv-preview" src="./docs/Mantsurov_CV_DotNet_Backend.png" width="100%" />
 
 </div>
 
