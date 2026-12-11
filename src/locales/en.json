@@ -14,7 +14,7 @@
   },
   "languages": {
     "english": "English",
-    "english_level": "Intermediate",
+    "english_level": "Upper-Intermediate",
     "ukrainian": "Ukrainian",
     "ukrainian_level": "Native"
   },
@@ -26,8 +26,8 @@
     "radio": "Radio Engineering"
   },
   "summary": {
-    "p1": "C# / .NET engineer with 2 years of commercial software development experience. I cover the full development lifecycle of complex web systems: from architecture design and service optimization to infrastructure deployment and UX polishing.",
-    "p2": "I rely on a broad engineering background in related technical fields, which allows me to quickly immerse myself in new domain areas. I enjoy taking initiative and sharing technical knowledge."
+    "p1": "C# / .NET engineer with 3 years of commercial software development experience. I cover the full development lifecycle of complex web systems: from architecture design and service optimization to infrastructure deployment and UX polishing.",
+    "p2": "I rely on a broad engineering background in related technical fields, which allows me to quickly immerse myself in new domain areas. Curious about how things work under the hood, proactive in taking initiative and sharing technical knowledge."
   },
   "projects": {
     "aniflow": {
@@ -53,7 +53,7 @@
     }
   },
   "footer": {
-    "text_p1": "Other notable projects can be found in my ",
+    "text_p1": "See other notable projects and freelance work in my ",
     "link_text": "GitHub portfolio"
   }
 }

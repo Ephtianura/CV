@@ -2,16 +2,16 @@
 
 # 📄 CV – Kostiantyn Mantsurov
 
-[![Live CV](https://img.shields.io/badge/Live_CV-35439F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://ephtianura.github.io/CV/)
-[![Download PDF](https://img.shields.io/badge/Download_PDF-24292F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./docs/Mantsurov_CV_DotNet_Backend.pdf)
+[![Live CV](https://img.shields.io/badge/Live_CV-35439F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://ephtianura.github.io/CV/?lang=en)
+[![Download PDF](https://img.shields.io/badge/Download_PDF-24292F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./docs/Mantsurov_CV_DotNet_Backend_Eng_01.27.pdf)
 
-<img alt="cv-preview" src="./docs/Mantsurov_CV_DotNet_Backend.png" width="100%" />
+[![Download PDF Ukr](https://img.shields.io/badge/Укр-Завантажити_PDF-24292F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./docs/Mantsurov_CV_DotNet_Backend_Ukr_01.27.pdf)
+
+<img alt="cv-preview" src="./docs/Mantsurov_CV_DotNet_Backend_Eng_01.27.png" width="100%" />
 
 </div>
 
----
-
-## 🛠️ Застосовую технології
+## 🛠️ Technologies I Use
 
 ![](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white) <!-- C# -->
 ![](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) <!-- ASP.NET Core -->
@@ -35,10 +35,13 @@
 ![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) <!-- Git -->
 ![](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) <!-- GitHub -->
 
-## ❔ Про себе
+## ❔ About me
 
-C# / .NET інженер із 2-річним досвідом виконання замовлень.
-Беру на себе повний цикл створення складних веб-систем: від проєктування архітектури, оптимізації сервісів до розгортання інфраструктури та полірування UX.
+C# / .NET engineer with 3 years of commercial software development experience. 
+I cover the full development lifecycle of complex web systems: 
+from architecture design and service optimization to infrastructure deployment and UX polishing.
 
-Спираюся на широкий інженерний бекграунд у суміжних сферах, що дозволяє
-швидко занурюватися у нові предметні області. Люблю брати ініціативу та ділитися знаннями.
+I rely on a broad engineering background in related technical fields, 
+which allows me to quickly immerse myself in new domain areas. 
+Curious about how things work under the hood, proactive in taking initiative and sharing technical knowledge.
+
